@@ -1,0 +1,25 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.idea/
+.DS_Store
+
+# Local credentials and data
+.env
+.env.*
+!.env.example
+*service-account*.json
+credentials/
+data/
+datasets/
+*.xlsx
+*.parquet
+
+# Generated model binaries and third-party case materials
+model_results/*.pkl
+Citi_Bank_Case_Study.pdf
