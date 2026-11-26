@@ -6,7 +6,7 @@ credit-risk analysis. Prepared for educational purposes.
 The project walks through data preparation, exploratory analysis, chronological
 train/test splitting, model comparison, and a human-reviewed scoring example.
 It uses Python notebooks and scripts with LendingClub loan data accessed from
-BigQuery. No source dataset or trained model binaries are included.
+BigQuery. No row-level source dataset or trained model binaries are included.
 
 ## Project contents
 
@@ -18,7 +18,8 @@ BigQuery. No source dataset or trained model binaries are included.
 | `explanatory_data_analysis.ipynb` | Explores the prepared data and target. |
 | `credit_risk_model_development.ipynb` | Compares credit-risk classifiers and exports aggregate results and model artifacts. |
 | `customer_test.ipynb` | Demonstrates scoring one test case and requesting optional Gemini commentary. |
-| `report.ipynb` | Provides a notebook walkthrough of the project and its limitations; rerun its cells to regenerate figures. |
+| `Feature Analysis.xlsx` | Provides a feature dictionary and aggregate source-field summaries. |
+| `Citi_Bank_Case_Study.pdf` | Case-study reading material. |
 | `model_results/*.csv` | Aggregate model and feature summaries. |
 
 ## Requirements and data access
@@ -53,6 +54,7 @@ appropriate legal and data-governance review, and qualified human oversight.
 ## License and third-party material
 
 Original project source code and documentation are licensed under the MIT
-License; see [`LICENSE`](LICENSE). This license does not grant rights to
-third-party datasets, documents, services, or other materials. Such materials
-remain subject to their own terms and are not included in this repository.
+License; see [`LICENSE`](LICENSE). The spreadsheet and case-study PDF are
+provided as separate educational materials and are not covered by the MIT
+License. Third-party datasets, services, and other materials remain subject to
+their own terms.

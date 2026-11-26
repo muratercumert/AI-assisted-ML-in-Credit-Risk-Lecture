@@ -19,7 +19,7 @@ data/
 datasets/
 *.xlsx
 *.parquet
+!Feature Analysis.xlsx
 
 # Generated model binaries and third-party case materials
 model_results/*.pkl
-Citi_Bank_Case_Study.pdf
