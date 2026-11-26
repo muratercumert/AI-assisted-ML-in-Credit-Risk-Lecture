@@ -1,7 +1,7 @@
 # AI-Assisted Machine Learning in Credit Risk
 
 An educational, end-to-end demonstration of a machine-learning workflow for
-credit-risk analysis. Prepared by **Murat Ercumert** for educational purposes.
+credit-risk analysis. Prepared for educational purposes.
 
 The project walks through data preparation, exploratory analysis, chronological
 train/test splitting, model comparison, and a human-reviewed scoring example.
@@ -41,7 +41,7 @@ table, permissions, and consequences before running it.
 
 ## Educational-use disclaimer
 
-This material is prepared by **Murat Ercumert for educational purposes only**.
+This material is prepared for educational purposes only.
 It is provided as-is, without guarantees of accuracy, completeness, fairness,
 calibration, or regulatory compliance. It is not financial, legal, investment,
 or lending advice; it is not a production-ready underwriting system and must
