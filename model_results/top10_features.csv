@@ -2,10 +2,10 @@ selected_feature
 total_rev_hi_lim
 fico_score
 annual_inc
+loan_amnt
+purpose
 dti
 tot_cur_bal
 grade
-verification_status
 int_rate
-installment
-loan_amnt
+verification_status
